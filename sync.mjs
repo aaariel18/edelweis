@@ -23,7 +23,8 @@ for(const k of ['posts','pages']){
  let res,items
  for(let attempt=0;attempt<3;attempt++){
  try{
- res=await fetch('https://edelweis.my.id/wp-json/wp/v2/'+k+'?sync_version=2&status=publish&per_page=50&orderby=id&order=asc&_fields=id,title,date,link,excerpt,status&page='+p,{headers:{Accept:'application/json','Cache-Control':'no-cache'},signal:AbortSignal.timeout(30000),redirect:'error'})
+ res=await fetch((attempt===0?'https://public-api.wordpress.com/wp/v2/sites/edelweis.my.id/':'https://edelweis.my.id/wp-json/wp/v2/')+k+'?status=publish&per_page=50&orderby=id&order=asc&_fields=id,title,date,link,excerpt,status&page='+p,{headers:{Accept:'application/json','Cache-Control':'no-cache'},signal:AbortSignal.timeout(30000),redirect:'error'})
+ console.log(k,p,res.status,res.headers.get('content-type'))
  if(!res.ok)throw Error(k+' HTTP '+res.status)
  items=await res.json()
  if(!Array.isArray(items)||!items.length)throw Error('Empty response')
