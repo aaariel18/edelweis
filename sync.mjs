@@ -20,16 +20,31 @@ let rows=[]
 for(const k of ['posts','pages']){
  let max=1,total
  for(let p=1;p<=max;p++){
- const res=await fetch('https://edelweis.my.id/wp-json/wp/v2/'+k+'?status=publish&per_page=50&orderby=id&order=asc&_fields=id,title,date,link,excerpt,status&page='+p,{signal:AbortSignal.timeout(30000),redirect:'error'})
- if(!res.ok||!res.headers.has('x-wp-total'))throw Error(k+' HTTP '+res.status)
+ let res,items
+ for(let attempt=0;attempt<3;attempt++){
+ try{
+ res=await fetch('https://edelweis.my.id/wp-json/wp/v2/'+k+'?sync_version=2&status=publish&per_page=50&orderby=id&order=asc&_fields=id,title,date,link,excerpt,status&page='+p,{headers:{Accept:'application/json','Cache-Control':'no-cache'},signal:AbortSignal.timeout(30000),redirect:'error'})
+ if(!res.ok)throw Error(k+' HTTP '+res.status)
+ items=await res.json()
+ if(!Array.isArray(items)||!items.length)throw Error('Empty response')
+ break
+ }catch(err){if(attempt===2)throw err;await new Promise(r=>setTimeout(r,2000*(attempt+1)))}
+ }
+ if(!res.headers.has('x-wp-total')||!res.headers.has('x-wp-totalpages')){
+ max=items.length===50?p+1:p
+ total=(p-1)*50+items.length
+ }else{
  max=Number(res.headers.get('x-wp-totalpages'))
  total=Number(res.headers.get('x-wp-total'))
- for(const x of await res.json()){
+ }
+ for(const x of items){
  if(x.status!=='publish'||typeof x.excerpt?.protected!=='boolean')throw Error('Unexpected response')
  rows.push({...x,k,title:x.title.rendered,excerpt:x.excerpt.rendered,locked:x.excerpt.protected})
  }}
  if(rows.filter(x=>x.k===k).length!==total)throw Error('Incomplete collection')
 }
+const previous=fs.readFileSync('README.md','utf8').split('utm_source=github').length-1
+if(rows.length<previous*0.9)throw Error('Check unexpected inventory drop')
 const files=render(rows.filter(x=>!x.locked))
 for(const k of ['posts','pages']){
  fs.mkdirSync(k,{recursive:true})
