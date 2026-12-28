@@ -6,13 +6,13 @@
 
 ## Terbaru
 
+- 2026-12-28 · **[FactoryLens CNC R3 — Dari uji laptop ke rencana rekaman produksi di server lokal](https://edelweis.my.id/2026/12/28/factorylens-cnc-r3-server-rekaman-tanpa-laptop/)**
 - 2026-12-28 · **[Mencegah Secret Bocor di Git dengan Gitleaks](https://edelweis.my.id/2026/12/28/gitleaks-scan-secret-git-history-ci/)**
 - 2026-12-27 · **[PromQL Alerting Rules: Membuat Alarm Server yang Tidak Berisik dan Mudah Ditindaklanjuti](https://edelweis.my.id/2026/12/27/promql-alerting-rules-for-pending-firing/)**
-- 2026-12-26 · **[FactoryLens CNC V.2 — Panduan Pemula Merekam Proses CNC dengan ESP32 dan Tapo C110](https://edelweis.my.id/2026/12/26/factorylens-cnc-v2-panduan-esp32-tapo-c110/)**
 
-## 105 artikel dalam 6 kategori
+## 106 artikel dalam 6 kategori
 
-[Berita Teknologi (5)](#kat-5) · [Catatan Proyek (24)](#kat-214) · [MikroTik (2)](#kat-209) · [Open Source (17)](#kat-7) · [Tips & Trik (27)](#kat-6) · [Tutorial Linux (30)](#kat-4)
+[Berita Teknologi (5)](#kat-5) · [Catatan Proyek (25)](#kat-214) · [MikroTik (2)](#kat-209) · [Open Source (17)](#kat-7) · [Tips & Trik (27)](#kat-6) · [Tutorial Linux (30)](#kat-4)
 
 <a name="kat-5"></a>
 
@@ -33,6 +33,7 @@
 ### Catatan Proyek
 
 <table>
+<tr><td><a href="https://edelweis.my.id/2026/12/28/factorylens-cnc-r3-server-rekaman-tanpa-laptop/"><img width="168" alt="Sampul FactoryLens CNC R3 — Dari uji laptop ke rencana rekaman produksi di server lokal" src="https://edelweis.my.id/wp-content/uploads/2026/12/factorylens-r3-rencana-server-lokal-300x169.webp"></a></td><td><strong>FactoryLens CNC R3 — Dari uji laptop ke rencana rekaman produksi di server lokal</strong><br><sub>2026-12-28</sub><br><a href="posts/3873.md">Ringkasan</a> &nbsp; · &nbsp; <a href="https://edelweis.my.id/2026/12/28/factorylens-cnc-r3-server-rekaman-tanpa-laptop/?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=edelweis">Baca selengkapnya →</a></td></tr>
 <tr><td><a href="https://edelweis.my.id/2026/12/26/factorylens-cnc-v2-panduan-esp32-tapo-c110/"><img width="168" alt="Sampul FactoryLens CNC V.2 — Panduan Pemula Merekam Proses CNC dengan ESP32 dan Tapo C110" src="https://edelweis.my.id/wp-content/uploads/2026/12/edelweis-2055-300x169.webp"></a></td><td><strong>FactoryLens CNC V.2 — Panduan Pemula Merekam Proses CNC dengan ESP32 dan Tapo C110</strong><br><sub>2026-12-26</sub><br><a href="posts/3853.md">Ringkasan</a> &nbsp; · &nbsp; <a href="https://edelweis.my.id/2026/12/26/factorylens-cnc-v2-panduan-esp32-tapo-c110/?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=edelweis">Baca selengkapnya →</a></td></tr>
 <tr><td><a href="https://edelweis.my.id/2026/12/18/email-hybrid-mailcow-pemulihan-biznet-gio/"><img width="168" alt="Sampul Email Kantor Tumbang? Solusi Hybrid Mailcow dan Tutorial dari Nol" src="https://edelweis.my.id/wp-content/uploads/2026/12/edelweis-email-hybrid-mailcow-uji-pulih-300x169.webp"></a></td><td><strong>Email Kantor Tumbang? Solusi Hybrid Mailcow dan Tutorial dari Nol</strong><br><sub>2026-12-18</sub><br><a href="posts/2884.md">Ringkasan</a> &nbsp; · &nbsp; <a href="https://edelweis.my.id/2026/12/18/email-hybrid-mailcow-pemulihan-biznet-gio/?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=edelweis">Baca selengkapnya →</a></td></tr>
 <tr><td><a href="https://edelweis.my.id/2026/11/29/mengelola-kapasitas-monitoring-dan-backup-infrastruktur-virtual/"><img width="168" alt="Sampul Mengelola kapasitas monitoring dan backup infrastruktur virtual" src="https://edelweis.my.id/wp-content/uploads/2026/12/edelweis-1652-hero-300x169.png"></a></td><td><strong>Mengelola kapasitas monitoring dan backup infrastruktur virtual</strong><br><sub>2026-11-29</sub><br><a href="posts/1652.md">Ringkasan</a> &nbsp; · &nbsp; <a href="https://edelweis.my.id/2026/11/29/mengelola-kapasitas-monitoring-dan-backup-infrastruktur-virtual/?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=edelweis">Baca selengkapnya →</a></td></tr>
