@@ -6,13 +6,13 @@
 
 ## Terbaru
 
+- 2026-12-28 · **[Mencegah Secret Bocor di Git dengan Gitleaks](https://edelweis.my.id/2026/12/28/gitleaks-scan-secret-git-history-ci/)**
 - 2026-12-27 · **[PromQL Alerting Rules: Membuat Alarm Server yang Tidak Berisik dan Mudah Ditindaklanjuti](https://edelweis.my.id/2026/12/27/promql-alerting-rules-for-pending-firing/)**
 - 2026-12-26 · **[FactoryLens CNC V.2 — Panduan Pemula Merekam Proses CNC dengan ESP32 dan Tapo C110](https://edelweis.my.id/2026/12/26/factorylens-cnc-v2-panduan-esp32-tapo-c110/)**
-- 2026-12-26 · **[OpenTelemetry Collector untuk Pemula](https://edelweis.my.id/2026/12/26/opentelemetry-collector-pipeline-otlp-observability/)**
 
-## 104 artikel dalam 6 kategori
+## 105 artikel dalam 6 kategori
 
-[Berita Teknologi (5)](#kat-5) · [Catatan Proyek (24)](#kat-214) · [MikroTik (2)](#kat-209) · [Open Source (16)](#kat-7) · [Tips & Trik (27)](#kat-6) · [Tutorial Linux (30)](#kat-4)
+[Berita Teknologi (5)](#kat-5) · [Catatan Proyek (24)](#kat-214) · [MikroTik (2)](#kat-209) · [Open Source (17)](#kat-7) · [Tips & Trik (27)](#kat-6) · [Tutorial Linux (30)](#kat-4)
 
 <a name="kat-5"></a>
 
@@ -77,6 +77,7 @@
 ### Open Source
 
 <table>
+<tr><td><a href="https://edelweis.my.id/2026/12/28/gitleaks-scan-secret-git-history-ci/"><img width="168" alt="Sampul Mencegah Secret Bocor di Git dengan Gitleaks" src="https://edelweis.my.id/wp-content/uploads/2026/11/edelweis-cover-gitleaks-300x169.png"></a></td><td><strong>Mencegah Secret Bocor di Git dengan Gitleaks</strong><br><sub>2026-12-28</sub><br><a href="posts/715.md">Ringkasan</a> &nbsp; · &nbsp; <a href="https://edelweis.my.id/2026/12/28/gitleaks-scan-secret-git-history-ci/?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=edelweis">Baca selengkapnya →</a></td></tr>
 <tr><td><a href="https://edelweis.my.id/2026/12/27/promql-alerting-rules-for-pending-firing/"><img width="168" alt="Sampul PromQL Alerting Rules: Membuat Alarm Server yang Tidak Berisik dan Mudah Ditindaklanjuti" src="https://edelweis.my.id/wp-content/uploads/2026/11/edelweis-cover-promql-300x169.png"></a></td><td><strong>PromQL Alerting Rules: Membuat Alarm Server yang Tidak Berisik dan Mudah Ditindaklanjuti</strong><br><sub>2026-12-27</sub><br><a href="posts/714.md">Ringkasan</a> &nbsp; · &nbsp; <a href="https://edelweis.my.id/2026/12/27/promql-alerting-rules-for-pending-firing/?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=edelweis">Baca selengkapnya →</a></td></tr>
 <tr><td><a href="https://edelweis.my.id/2026/12/26/opentelemetry-collector-pipeline-otlp-observability/"><img width="168" alt="Sampul OpenTelemetry Collector untuk Pemula" src="https://edelweis.my.id/wp-content/uploads/2026/11/edelweis-cover-otel-300x169.png"></a></td><td><strong>OpenTelemetry Collector untuk Pemula</strong><br><sub>2026-12-26</sub><br><a href="posts/713.md">Ringkasan</a> &nbsp; · &nbsp; <a href="https://edelweis.my.id/2026/12/26/opentelemetry-collector-pipeline-otlp-observability/?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=edelweis">Baca selengkapnya →</a></td></tr>
 <tr><td><a href="https://edelweis.my.id/2026/12/24/sqlite-wal-mode-backup-online-integrity-check/"><img width="168" alt="Sampul SQLite WAL Mode dan Backup Aman" src="https://edelweis.my.id/wp-content/uploads/2026/11/edelweis-cover-sqlite-300x169.png"></a></td><td><strong>SQLite WAL Mode dan Backup Aman</strong><br><sub>2026-12-24</sub><br><a href="posts/711.md">Ringkasan</a> &nbsp; · &nbsp; <a href="https://edelweis.my.id/2026/12/24/sqlite-wal-mode-backup-online-integrity-check/?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=edelweis">Baca selengkapnya →</a></td></tr>
