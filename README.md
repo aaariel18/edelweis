@@ -6,13 +6,13 @@
 
 ## Terbaru
 
+- 2026-12-29 · **[Panduan Praktik Lengkap FactoryLens CNC: Dari Meja Kerja Pemula sampai Dashboard Manajemen](https://edelweis.my.id/2026/12/29/panduan-lengkap-factorylens-cnc-dari-nol-sampai-dashboard-manajemen-gabungan-pilot-v-2-workshop-1-1-r3/)**
 - 2026-12-29 · **[FactoryLens Workshop — Membuat Aplikasi Web Laporan CNC dari Panel ESP32 sampai Dashboard Manajemen](https://edelweis.my.id/2026/12/29/factorylens-workshop-aplikasi-web-laporan-cnc/)**
 - 2026-12-29 · **[Mengenal SBOM dengan Syft dan Grype](https://edelweis.my.id/2026/12/29/sbom-syft-grype-audit-kerentanan-container/)**
-- 2026-12-28 · **[FactoryLens CNC R3 untuk Pemula — Dari Uji Rekaman di Laptop ke Persiapan Ubuntu Server](https://edelweis.my.id/2026/12/28/factorylens-cnc-r3-server-rekaman-tanpa-laptop/)**
 
-## 108 artikel dalam 6 kategori
+## 109 artikel dalam 6 kategori
 
-[Berita Teknologi (5)](#kat-5) · [Catatan Proyek (26)](#kat-214) · [MikroTik (2)](#kat-209) · [Open Source (17)](#kat-7) · [Tips & Trik (27)](#kat-6) · [Tutorial Linux (31)](#kat-4)
+[Berita Teknologi (5)](#kat-5) · [Catatan Proyek (27)](#kat-214) · [MikroTik (2)](#kat-209) · [Open Source (17)](#kat-7) · [Tips & Trik (27)](#kat-6) · [Tutorial Linux (31)](#kat-4)
 
 <a name="kat-5"></a>
 
@@ -33,6 +33,7 @@
 ### Catatan Proyek
 
 <table>
+<tr><td><a href="https://edelweis.my.id/2026/12/29/panduan-lengkap-factorylens-cnc-dari-nol-sampai-dashboard-manajemen-gabungan-pilot-v-2-workshop-1-1-r3/">Lihat artikel</a></td><td><strong>Panduan Praktik Lengkap FactoryLens CNC: Dari Meja Kerja Pemula sampai Dashboard Manajemen</strong><br><sub>2026-12-29</sub><br><a href="posts/4616.md">Ringkasan</a> &nbsp; · &nbsp; <a href="https://edelweis.my.id/2026/12/29/panduan-lengkap-factorylens-cnc-dari-nol-sampai-dashboard-manajemen-gabungan-pilot-v-2-workshop-1-1-r3/?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=edelweis">Baca selengkapnya →</a></td></tr>
 <tr><td><a href="https://edelweis.my.id/2026/12/29/factorylens-workshop-aplikasi-web-laporan-cnc/"><img width="168" alt="Sampul FactoryLens Workshop — Membuat Aplikasi Web Laporan CNC dari Panel ESP32 sampai Dashboard Manajemen" src="https://edelweis.my.id/wp-content/uploads/2026/12/factorylens-workshop-management-300x178.webp"></a></td><td><strong>FactoryLens Workshop — Membuat Aplikasi Web Laporan CNC dari Panel ESP32 sampai Dashboard Manajemen</strong><br><sub>2026-12-29</sub><br><a href="posts/3907.md">Ringkasan</a> &nbsp; · &nbsp; <a href="https://edelweis.my.id/2026/12/29/factorylens-workshop-aplikasi-web-laporan-cnc/?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=edelweis">Baca selengkapnya →</a></td></tr>
 <tr><td><a href="https://edelweis.my.id/2026/12/28/factorylens-cnc-r3-server-rekaman-tanpa-laptop/"><img width="168" alt="Sampul FactoryLens CNC R3 untuk Pemula — Dari Uji Rekaman di Laptop ke Persiapan Ubuntu Server" src="https://edelweis.my.id/wp-content/uploads/2026/12/factorylens-r3-rencana-server-lokal-300x169.webp"></a></td><td><strong>FactoryLens CNC R3 untuk Pemula — Dari Uji Rekaman di Laptop ke Persiapan Ubuntu Server</strong><br><sub>2026-12-28</sub><br><a href="posts/3873.md">Ringkasan</a> &nbsp; · &nbsp; <a href="https://edelweis.my.id/2026/12/28/factorylens-cnc-r3-server-rekaman-tanpa-laptop/?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=edelweis">Baca selengkapnya →</a></td></tr>
 <tr><td><a href="https://edelweis.my.id/2026/12/26/factorylens-cnc-v2-panduan-esp32-tapo-c110/"><img width="168" alt="Sampul FactoryLens CNC V.2 — Panduan Pemula Merekam Proses CNC dengan ESP32 dan Tapo C110" src="https://edelweis.my.id/wp-content/uploads/2026/12/edelweis-2055-300x169.webp"></a></td><td><strong>FactoryLens CNC V.2 — Panduan Pemula Merekam Proses CNC dengan ESP32 dan Tapo C110</strong><br><sub>2026-12-26</sub><br><a href="posts/3853.md">Ringkasan</a> &nbsp; · &nbsp; <a href="https://edelweis.my.id/2026/12/26/factorylens-cnc-v2-panduan-esp32-tapo-c110/?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=edelweis">Baca selengkapnya →</a></td></tr>
