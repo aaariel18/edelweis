@@ -6,13 +6,13 @@
 
 ## Terbaru
 
+- 2026-12-31 · **[Mengatur Pembaruan Dependensi dengan Renovate](https://edelweis.my.id/2026/12/31/renovate-bot-otomasi-pembaruan-dependency-repository/)**
 - 2026-12-30 · **[Menyimpan Secrets Konfigurasi dengan SOPS dan age](https://edelweis.my.id/2026/12/30/sops-age-enkripsi-secrets-file-konfigurasi-git/)**
 - 2026-12-29 · **[Panduan Praktik Lengkap FactoryLens CNC: Dari Meja Kerja Pemula sampai Dashboard Manajemen](https://edelweis.my.id/2026/12/29/panduan-lengkap-factorylens-cnc-dari-nol-sampai-dashboard-manajemen-gabungan-pilot-v-2-workshop-1-1-r3/)**
-- 2026-12-29 · **[FactoryLens Workshop — Membuat Aplikasi Web Laporan CNC dari Panel ESP32 sampai Dashboard Manajemen](https://edelweis.my.id/2026/12/29/factorylens-workshop-aplikasi-web-laporan-cnc/)**
 
-## 110 artikel dalam 6 kategori
+## 111 artikel dalam 6 kategori
 
-[Berita Teknologi (5)](#kat-5) · [Catatan Proyek (27)](#kat-214) · [MikroTik (2)](#kat-209) · [Open Source (17)](#kat-7) · [Tips & Trik (28)](#kat-6) · [Tutorial Linux (31)](#kat-4)
+[Berita Teknologi (5)](#kat-5) · [Catatan Proyek (27)](#kat-214) · [MikroTik (2)](#kat-209) · [Open Source (18)](#kat-7) · [Tips & Trik (28)](#kat-6) · [Tutorial Linux (31)](#kat-4)
 
 <a name="kat-5"></a>
 
@@ -80,6 +80,7 @@
 ### Open Source
 
 <table>
+<tr><td><a href="https://edelweis.my.id/2026/12/31/renovate-bot-otomasi-pembaruan-dependency-repository/"><img width="168" alt="Sampul Mengatur Pembaruan Dependensi dengan Renovate" src="https://edelweis.my.id/wp-content/uploads/2026/12/edelweis-r3-795-300x169.webp"></a></td><td><strong>Mengatur Pembaruan Dependensi dengan Renovate</strong><br><sub>2026-12-31</sub><br><a href="posts/795.md">Ringkasan</a> &nbsp; · &nbsp; <a href="https://edelweis.my.id/2026/12/31/renovate-bot-otomasi-pembaruan-dependency-repository/?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=edelweis">Baca selengkapnya →</a></td></tr>
 <tr><td><a href="https://edelweis.my.id/2026/12/28/gitleaks-scan-secret-git-history-ci/"><img width="168" alt="Sampul Mencegah Secret Bocor di Git dengan Gitleaks" src="https://edelweis.my.id/wp-content/uploads/2026/11/edelweis-cover-gitleaks-300x169.png"></a></td><td><strong>Mencegah Secret Bocor di Git dengan Gitleaks</strong><br><sub>2026-12-28</sub><br><a href="posts/715.md">Ringkasan</a> &nbsp; · &nbsp; <a href="https://edelweis.my.id/2026/12/28/gitleaks-scan-secret-git-history-ci/?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=edelweis">Baca selengkapnya →</a></td></tr>
 <tr><td><a href="https://edelweis.my.id/2026/12/27/promql-alerting-rules-for-pending-firing/"><img width="168" alt="Sampul PromQL Alerting Rules: Membuat Alarm Server yang Tidak Berisik dan Mudah Ditindaklanjuti" src="https://edelweis.my.id/wp-content/uploads/2026/11/edelweis-cover-promql-300x169.png"></a></td><td><strong>PromQL Alerting Rules: Membuat Alarm Server yang Tidak Berisik dan Mudah Ditindaklanjuti</strong><br><sub>2026-12-27</sub><br><a href="posts/714.md">Ringkasan</a> &nbsp; · &nbsp; <a href="https://edelweis.my.id/2026/12/27/promql-alerting-rules-for-pending-firing/?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=edelweis">Baca selengkapnya →</a></td></tr>
 <tr><td><a href="https://edelweis.my.id/2026/12/26/opentelemetry-collector-pipeline-otlp-observability/"><img width="168" alt="Sampul OpenTelemetry Collector untuk Pemula" src="https://edelweis.my.id/wp-content/uploads/2026/11/edelweis-cover-otel-300x169.png"></a></td><td><strong>OpenTelemetry Collector untuk Pemula</strong><br><sub>2026-12-26</sub><br><a href="posts/713.md">Ringkasan</a> &nbsp; · &nbsp; <a href="https://edelweis.my.id/2026/12/26/opentelemetry-collector-pipeline-otlp-observability/?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=edelweis">Baca selengkapnya →</a></td></tr>
