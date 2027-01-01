@@ -6,13 +6,13 @@
 
 ## Terbaru
 
+- 2027-01-01 · **[Audit Aktivitas Linux dengan auditd dan ausearch](https://edelweis.my.id/2027/01/01/linux-auditd-ausearch-jejak-perubahan-file-konfigurasi/)**
 - 2026-12-31 · **[Mengatur Pembaruan Dependensi dengan Renovate](https://edelweis.my.id/2026/12/31/renovate-bot-otomasi-pembaruan-dependency-repository/)**
 - 2026-12-30 · **[Menyimpan Secrets Konfigurasi dengan SOPS dan age](https://edelweis.my.id/2026/12/30/sops-age-enkripsi-secrets-file-konfigurasi-git/)**
-- 2026-12-29 · **[Panduan Praktik Lengkap FactoryLens CNC: Dari Meja Kerja Pemula sampai Dashboard Manajemen](https://edelweis.my.id/2026/12/29/panduan-lengkap-factorylens-cnc-dari-nol-sampai-dashboard-manajemen-gabungan-pilot-v-2-workshop-1-1-r3/)**
 
-## 111 artikel dalam 6 kategori
+## 112 artikel dalam 6 kategori
 
-[Berita Teknologi (5)](#kat-5) · [Catatan Proyek (27)](#kat-214) · [MikroTik (2)](#kat-209) · [Open Source (18)](#kat-7) · [Tips & Trik (28)](#kat-6) · [Tutorial Linux (31)](#kat-4)
+[Berita Teknologi (5)](#kat-5) · [Catatan Proyek (27)](#kat-214) · [MikroTik (2)](#kat-209) · [Open Source (18)](#kat-7) · [Tips & Trik (28)](#kat-6) · [Tutorial Linux (32)](#kat-4)
 
 <a name="kat-5"></a>
 
@@ -144,6 +144,7 @@
 ### Tutorial Linux
 
 <table>
+<tr><td><a href="https://edelweis.my.id/2027/01/01/linux-auditd-ausearch-jejak-perubahan-file-konfigurasi/"><img width="168" alt="Sampul Audit Aktivitas Linux dengan auditd dan ausearch" src="https://edelweis.my.id/wp-content/uploads/2026/12/edelweis-r3-796-300x169.webp"></a></td><td><strong>Audit Aktivitas Linux dengan auditd dan ausearch</strong><br><sub>2027-01-01</sub><br><a href="posts/796.md">Ringkasan</a> &nbsp; · &nbsp; <a href="https://edelweis.my.id/2027/01/01/linux-auditd-ausearch-jejak-perubahan-file-konfigurasi/?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=edelweis">Baca selengkapnya →</a></td></tr>
 <tr><td><a href="https://edelweis.my.id/2026/12/29/sbom-syft-grype-audit-kerentanan-container/"><img width="168" alt="Sampul Mengenal SBOM dengan Syft dan Grype" src="https://edelweis.my.id/wp-content/uploads/2026/12/edelweis-r3-793-300x169.webp"></a></td><td><strong>Mengenal SBOM dengan Syft dan Grype</strong><br><sub>2026-12-29</sub><br><a href="posts/793.md">Ringkasan</a> &nbsp; · &nbsp; <a href="https://edelweis.my.id/2026/12/29/sbom-syft-grype-audit-kerentanan-container/?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=edelweis">Baca selengkapnya →</a></td></tr>
 <tr><td><a href="https://edelweis.my.id/2026/12/25/postgresql-pitr-wal-base-backup-recovery-target/"><img width="168" alt="Sampul PostgreSQL Point-in-Time Recovery" src="https://edelweis.my.id/wp-content/uploads/2026/11/edelweis-cover-postgres-pitr-300x169.png"></a></td><td><strong>PostgreSQL Point-in-Time Recovery</strong><br><sub>2026-12-25</sub><br><a href="posts/712.md">Ringkasan</a> &nbsp; · &nbsp; <a href="https://edelweis.my.id/2026/12/25/postgresql-pitr-wal-base-backup-recovery-target/?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=edelweis">Baca selengkapnya →</a></td></tr>
 <tr><td><a href="https://edelweis.my.id/2026/12/23/chrony-ntp-sinkronisasi-waktu-linux/"><img width="168" alt="Sampul Sinkronisasi Waktu Linux dengan Chrony" src="https://edelweis.my.id/wp-content/uploads/2026/11/edelweis-cover-chrony-300x169.png"></a></td><td><strong>Sinkronisasi Waktu Linux dengan Chrony</strong><br><sub>2026-12-23</sub><br><a href="posts/689.md">Ringkasan</a> &nbsp; · &nbsp; <a href="https://edelweis.my.id/2026/12/23/chrony-ntp-sinkronisasi-waktu-linux/?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=edelweis">Baca selengkapnya →</a></td></tr>
