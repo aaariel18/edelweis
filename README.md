@@ -6,13 +6,13 @@
 
 ## Terbaru
 
+- 2027-01-02 · **[Memperkuat Website dengan HTTP Security Headers](https://edelweis.my.id/2027/01/02/http-security-headers-csp-report-only-hsts-nginx/)**
 - 2027-01-01 · **[Audit Aktivitas Linux dengan auditd dan ausearch](https://edelweis.my.id/2027/01/01/linux-auditd-ausearch-jejak-perubahan-file-konfigurasi/)**
 - 2026-12-31 · **[Mengatur Pembaruan Dependensi dengan Renovate](https://edelweis.my.id/2026/12/31/renovate-bot-otomasi-pembaruan-dependency-repository/)**
-- 2026-12-30 · **[Menyimpan Secrets Konfigurasi dengan SOPS dan age](https://edelweis.my.id/2026/12/30/sops-age-enkripsi-secrets-file-konfigurasi-git/)**
 
-## 112 artikel dalam 6 kategori
+## 113 artikel dalam 6 kategori
 
-[Berita Teknologi (5)](#kat-5) · [Catatan Proyek (27)](#kat-214) · [MikroTik (2)](#kat-209) · [Open Source (18)](#kat-7) · [Tips & Trik (28)](#kat-6) · [Tutorial Linux (32)](#kat-4)
+[Berita Teknologi (5)](#kat-5) · [Catatan Proyek (27)](#kat-214) · [MikroTik (2)](#kat-209) · [Open Source (18)](#kat-7) · [Tips & Trik (29)](#kat-6) · [Tutorial Linux (32)](#kat-4)
 
 <a name="kat-5"></a>
 
@@ -107,6 +107,7 @@
 ### Tips & Trik
 
 <table>
+<tr><td><a href="https://edelweis.my.id/2027/01/02/http-security-headers-csp-report-only-hsts-nginx/"><img width="168" alt="Sampul Memperkuat Website dengan HTTP Security Headers" src="https://edelweis.my.id/wp-content/uploads/2026/12/edelweis-r3-797-300x169.webp"></a></td><td><strong>Memperkuat Website dengan HTTP Security Headers</strong><br><sub>2027-01-02</sub><br><a href="posts/797.md">Ringkasan</a> &nbsp; · &nbsp; <a href="https://edelweis.my.id/2027/01/02/http-security-headers-csp-report-only-hsts-nginx/?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=edelweis">Baca selengkapnya →</a></td></tr>
 <tr><td><a href="https://edelweis.my.id/2026/12/30/sops-age-enkripsi-secrets-file-konfigurasi-git/"><img width="168" alt="Sampul Menyimpan Secrets Konfigurasi dengan SOPS dan age" src="https://edelweis.my.id/wp-content/uploads/2026/12/edelweis-r3-794-300x169.webp"></a></td><td><strong>Menyimpan Secrets Konfigurasi dengan SOPS dan age</strong><br><sub>2026-12-30</sub><br><a href="posts/794.md">Ringkasan</a> &nbsp; · &nbsp; <a href="https://edelweis.my.id/2026/12/30/sops-age-enkripsi-secrets-file-konfigurasi-git/?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=edelweis">Baca selengkapnya →</a></td></tr>
 <tr><td><a href="https://edelweis.my.id/2026/12/22/cek-sertifikat-https-openssl-curl-chain-expiry/"><img width="168" alt="Sampul Troubleshooting Sertifikat HTTPS dengan OpenSSL dan curl" src="https://edelweis.my.id/wp-content/uploads/2026/11/edelweis-cover-tls-chain-300x169.png"></a></td><td><strong>Troubleshooting Sertifikat HTTPS dengan OpenSSL dan curl</strong><br><sub>2026-12-22</sub><br><a href="posts/688.md">Ringkasan</a> &nbsp; · &nbsp; <a href="https://edelweis.my.id/2026/12/22/cek-sertifikat-https-openssl-curl-chain-expiry/?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=edelweis">Baca selengkapnya →</a></td></tr>
 <tr><td><a href="https://edelweis.my.id/2026/12/19/vlan-segmentasi-homelab-server-iot-tamu/"><img width="168" alt="Sampul Segmentasi Jaringan Homelab dengan VLAN" src="https://edelweis.my.id/wp-content/uploads/2026/11/edelweis-cover-vlan-300x169.png"></a></td><td><strong>Segmentasi Jaringan Homelab dengan VLAN</strong><br><sub>2026-12-19</sub><br><a href="posts/685.md">Ringkasan</a> &nbsp; · &nbsp; <a href="https://edelweis.my.id/2026/12/19/vlan-segmentasi-homelab-server-iot-tamu/?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=edelweis">Baca selengkapnya →</a></td></tr>
